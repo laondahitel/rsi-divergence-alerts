@@ -16,13 +16,13 @@
     "H4": {
       "buy_state": "IDLE",
       "buy_ref_low_price": 24976.5,
-      "buy_ref_low_rsi": 19.97692280000001,
+      "buy_ref_low_rsi": 16.703139760898537,
       "buy_ref_low_time": "2026-11-20T19:00:00+00:00",
       "sell_state": "IDLE",
       "sell_ref_high_price": 28607.75,
       "sell_ref_high_rsi": 96.09728990109673,
       "sell_ref_high_time": "2026-11-12T23:00:00+00:00",
-      "last_buy_alert_candle": "2026-11-17T19:00:00+00:00",
+      "last_buy_alert_candle": "2026-11-19T15:00:00+00:00",
       "last_sell_alert_candle": "2026-11-10T23:00:00+00:00"
     },
     "D1": {
@@ -40,11 +40,11 @@
     "W1": {
       "buy_state": "WAIT_DIVERGENCE",
       "buy_ref_low_price": 24976.5,
-      "buy_ref_low_rsi": 32.89250072453824,
+      "buy_ref_low_rsi": 32.916124980820726,
       "buy_ref_low_time": "2026-11-22T00:00:00+00:00",
       "sell_state": "IDLE",
       "sell_ref_high_price": 31336.75,
-      "sell_ref_high_rsi": 64.41051103113634,
+      "sell_ref_high_rsi": 64.636430982648,
       "sell_ref_high_time": "2026-06-07T00:00:00+00:00",
       "last_buy_alert_candle": "2025-04-13T00:00:00+00:00",
       "last_sell_alert_candle": "2026-10-11T00:00:00+00:00"
