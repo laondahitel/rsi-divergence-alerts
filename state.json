@@ -16,7 +16,7 @@
     "H4": {
       "buy_state": "IDLE",
       "buy_ref_low_price": 24976.5,
-      "buy_ref_low_rsi": 16.703139760898537,
+      "buy_ref_low_rsi": 20.209039432118658,
       "buy_ref_low_time": "2026-11-20T19:00:00+00:00",
       "sell_state": "IDLE",
       "sell_ref_high_price": 28607.75,
